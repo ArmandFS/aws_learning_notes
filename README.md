@@ -1,2 +1,11 @@
-# aws_learning_notes
-Repo for putting in my study notes about anything AWS related frfr (will probably put ts in markdown type shi)
+# AWS Learning Notes
+
+My running notes as I learn AWS. Updated as I go.
+
+## Topics
+- [ ] EC2
+- [ ] S3
+- [ ] VPC
+- [ ] IAM
+- [ ] Lambda
+- [ ] RDS
