@@ -9,3 +9,4 @@ My running notes as I learn AWS. Updated as I go.
 - [ ] IAM
 - [ ] Lambda
 - [ ] RDS
+- [ ] others
